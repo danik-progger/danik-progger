@@ -1,6 +1,5 @@
 # Hey 👋 I'm Dan
 
-<h3 align="center">A passionate developer</h3>
 
 <img width="200px" align="right" src="https://media.tenor.com/_mYZWyrW3AUAAAAi/peach-goma-pc-night-keyboard-smashing.gif" />
 
