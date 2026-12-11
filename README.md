@@ -1,6 +1,6 @@
 # Hey 👋 I'm Dan
 
-<!-- <h3 align="center">A passionate developer</h3> -->
+<h3 align="center">A passionate developer</h3>
 
 <img width="200px" align="right" src="https://media.tenor.com/_mYZWyrW3AUAAAAi/peach-goma-pc-night-keyboard-smashing.gif" />
 
@@ -11,7 +11,7 @@
 #### Languages
 
   <img align="left" width="36" src="assets/ts.svg" /> 
-  <!---   <img align="left" width="36" src="assets/rs.svg" /> --->
+  <img align="left" width="36" src="assets/rs.svg" />
   <img align="left" width="36" src="assets/go.svg" />
   <img width="36" src="assets/py.svg"/>
 
